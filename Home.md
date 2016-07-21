@@ -13,6 +13,6 @@ Once the heteroclinic fiber has been found, another set of programs evaluate the
 Each routine contains comments that may help to follow what it is being doing.
 * system_params.dat contains system parameters: omega (frequency of the forcing) te (rescaling for the amplitude of the forcing) and tk (rescaling for the amplitude of the coupling)
 * clients_sm and clints_um are the list of clients to compute the intersections between x=0 and the stable and unstable fibers, respectively 
-*integrate_forwards.cpp, find_sm.cpp, integrate_bacwards.cpp and find_um.cpp integrate the system forwards and backwards 
-*find_sm.sh and find_um.sh the secant method to find the intersection between x=0 and the stable and unstable fibers, respectively.
-*find_hetN.sh launches the whole process and contains the Bolzano's loop. Last version of the script is 4.2, and is the one that I recommend to use.
+* integrate_forwards.cpp, find_sm.cpp, integrate_bacwards.cpp and find_um.cpp integrate the system forwards and backwards 
+* find_sm.sh and find_um.sh the secant method to find the intersection between x=0 and the stable and unstable fibers, respectively.
+* find_hetN.sh launches the whole process and contains the Bolzano's loop. Last version of the script is 4.2, and is the one that I recommend to use.
