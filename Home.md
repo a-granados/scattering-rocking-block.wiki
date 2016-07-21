@@ -1,4 +1,4 @@
-This software was to compute the numerical results presented in the paper "The scattering map in two coupled piecewise-smooth systems, with numerical application to rocking blocks". See the paper for details on the system and parameters definition.
+This software was to compute the numerical results presented in the paper "The scattering map in two coupled piecewise-smooth systems, with numerical application to rocking blocks" (see <a href="http://agranados.no-ip.org"> my webpage</a>). See the paper for details on the system and parameters definition.
 
 
 **General description**
